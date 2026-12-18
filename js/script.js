@@ -59,7 +59,7 @@ const translations = {
         'exp.lead': 'Erfahrung in internationalen SaaS-Startups und Unternehmen – remote und vor Ort.',
 
         'exp.j1.role': 'Softwareentwickler — KI & Python',
-        'exp.j1.meta': '<span class="chip">📍 Deutschland</span><span class="chip">Jun 2026 – Heute</span><span class="chip">Teilzeit </span>',
+        'exp.j1.meta': '<span class="chip">📍 Deutschland</span><span class="chip">Jun 2026 – Heute</span>',
         'exp.j1.bullets': '<li>Aufbau einer <strong>KI-gestützten Onboarding-Pipeline für Unternehmen</strong> mit Python, <strong>Playwright</strong> und der <strong>Anthropic Claude API</strong> – mit Automatisierung von Web Scraping, Inhaltsextraktion, Klassifizierung und Account-Provisionierung auf Basis unstrukturierter Unternehmenswebsites.</li><li>Entwurf von Prompts und <strong>strukturierten JSON-Ausgaben</strong>, um externe Unternehmensinformationen in nutzbare Unternehmensprofile zu überführen – inklusive Validierung sowie Retry-/Fehlerbehandlung.</li><li>Entwicklung asynchroner Verarbeitungs-Workflows mit <strong>Celery</strong> und <strong>Redis</strong> für KI-Anreicherungsaufgaben, die lang laufende Arbeit vom Request-Pfad entkoppeln.</li><li>Entwicklung einer <strong>B2B-Publishing-Plattform</strong> mit Zahlungsabwicklung, Anbieterportalen und Hintergrundverarbeitung – tätig in Backend-Entwicklung, KI-Integration, Deployment und Cloud-Infrastruktur.</li>',
 
         'exp.j2.role': 'Backend Engineer',
