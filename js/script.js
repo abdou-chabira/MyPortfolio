@@ -14,8 +14,8 @@ const translations = {
 
         // Hero
         'hero.badge': 'Offen für Festanstellungen in Deutschland',
-        'hero.role': 'AI Engineer — Python · LLM-Anwendungen & Automatisierung',
-        'hero.desc': 'Ich entwickle LLM-basierte Anwendungen, KI-Automatisierungspipelines und agentische Workflows in Python — mit den APIs von OpenAI und Anthropic Claude, Prompt Engineering, Web Scraping und strukturierter Datenextraktion, gestützt auf Django, Celery, Redis, Docker und AWS – mit nachweisbarer Wirkung: LLM-Unternehmenszusammenfassungen in unter 10 Sekunden, 9× schnellere Berichte und Systeme, die über 50.000 Anfragen/Tag bewältigen.',
+        'hero.role': 'Python Backend Engineer, KI-Integrationen',
+        'hero.desc': 'Seit 6 Jahren entwickle ich APIs, Zahlungssysteme und Hintergrundprozesse mit Python, Django, PostgreSQL, Celery und Redis. Außerdem binde ich KI über die APIs von OpenAI und Anthropic Claude ein. Durch meine Arbeit wurden Berichte 9× schneller, und Integrationen liefen mit über 50.000 API-Aufrufen pro Tag.',
         'hero.cv': '⬇ Lebenslauf herunterladen',
         'hero.cvEn': 'Englisch',
         'hero.cvDe': 'Deutsch',
@@ -28,9 +28,9 @@ const translations = {
 
         // About
         'about.eyebrow': 'Über mich',
-        'about.title': 'KI-Engineering auf solidem Software-Fundament',
-        'about.p1': 'Ich bin ein KI-orientierter Python-Engineer und entwickle LLM-basierte Anwendungen, KI-Automatisierungspipelines und agentische Workflows. Ich habe praktische Erfahrung mit den APIs von OpenAI und Anthropic Claude, Prompt Engineering, Web Scraping, strukturierter Datenextraktion und asynchroner Verarbeitung – auf einem soliden Fundament aus APIs, Datenbanken, Testing und Cloud-Infrastruktur.',
-        'about.p2': 'Ich habe KI-gestützte Anwendungen von Grund auf mit Python, Django, Celery, Redis, Docker und AWS entwickelt – mit nachweisbarer Wirkung: LLM-Unternehmenszusammenfassungen in unter 10 Sekunden, 9× schnellere Berichte, 35 % geringere API-Latenz und Systeme, die über 50.000 Anfragen/Tag bewältigen. Ich arbeite testgetrieben (TDD, pytest) und fühle mich in agilen, cross-funktionalen Remote-Teams wohl.',
+        'about.title': 'Backend-Entwicklung, mit KI dort, wo sie hilft',
+        'about.p1': 'Ich bin Python-Backend-Entwickler. Ich habe ein Finanzverwaltungssystem für eine Rentenkasse und Integrationen für ein US-amerikanisches SaaS-Unternehmen gebaut. Aktuell entwickle ich eine B2B-Publishing-Plattform mit Zahlungen und Anbieterportalen.',
+        'about.p2': 'KI-Funktionen setze ich dort ein, wo sie Arbeit sparen, zum Beispiel um aus einer Unternehmenswebsite ein fertiges Profil zu erstellen. Ich schreibe automatisierte Tests mit pytest und habe in Remote-Teams und vor Ort gearbeitet.',
         'about.p3': 'Ich lebe in Augsburg, Deutschland, mit einer gültigen deutschen Arbeitserlaubnis – sofort einsatzbereit, ohne Visa-Sponsoring – und bin offen für einen Umzug innerhalb Deutschlands.',
         'about.h1title': 'LLM-Anwendungen',
         'about.h1desc': 'Entwicklung LLM-basierter Anwendungen mit den APIs von OpenAI & Anthropic Claude, Prompt Engineering und strukturierter Datenextraktion.',
@@ -44,7 +44,7 @@ const translations = {
         // Skills
         'skills.eyebrow': 'Kenntnisse',
         'skills.title': 'Technischer Werkzeugkasten',
-        'skills.lead': 'Die KI-Werkzeuge, Sprachen und Plattformen, mit denen ich LLM-basierte Anwendungen und Automatisierung baue.',
+        'skills.lead': 'Die Sprachen, Datenbanken und Plattformen, mit denen ich Backends und KI-Funktionen baue.',
         'skills.c1': '<span class="ic">🐍</span> Sprachen & Frameworks',
         'skills.cai': '<span class="ic">🤖</span> KI & LLM Engineering',
         'skills.c2': '<span class="ic">🗄️</span> Datenbanken',
@@ -73,7 +73,7 @@ const translations = {
         // Projects
         'proj.eyebrow': 'Projekte',
         'proj.title': 'Ausgewählte Arbeiten',
-        'proj.lead': 'Praxisprojekte mit Fokus auf LLM-Anwendungen, KI-Automatisierung und asynchrone Verarbeitungspipelines.',
+        'proj.lead': 'Backend-Projekte mit APIs, Hintergrundprozessen und KI-Funktionen.',
         'proj.link': 'GitHub-Repository ↗',
         'proj.p1.tag': 'KI-Deal-Intelligence & Wettbewerbs-Tracker für Vertriebsteams',
         'proj.p1.desc': 'End-to-End-Backend für automatisierte Unternehmensrecherche und Outreach:',
@@ -82,9 +82,13 @@ const translations = {
         'proj.p4.desc': 'Eine webhook-gesteuerte, asynchrone Audioverarbeitungs-Pipeline, die Anrufaufzeichnungen in Transkripte und Sentiment-Signale überführt:',
         'proj.p4.bullets': '<li>Verarbeitung von ca. 5.000 Anrufen/Monat, ohne die Hauptanwendung zu blockieren – mit Python, Flask, Celery und AWS EC2/S3</li><li>Speech-to-Text-Transkription mit TensorFlow und anschließender Sentimentanalyse der Audiospuren von Anrufer und Angerufenem</li><li>Asynchrone Task-Verarbeitung mit Retries zur Bewältigung schwankender Audioverarbeitungslasten</li>',
         'proj.p2.tag': 'Asynchrone B2B-Datenanreicherungs-Plattform',
-        'proj.p2.desc': 'Eine skalierbare, asynchrone Lead-Enrichment-Plattform mit Django und Celery, die reale SaaS-Enrichment-Workflows simuliert. Demonstriert verteilte Task-Verarbeitung, Idempotenz-Schutz, Rate-Limiting, Monitoring und produktionsreife Sicherheit.',
+        'proj.p2.desc': 'Eine Demo-API, die Vertriebskontakte im Hintergrund mit Django und Celery anreichert. Die Datenanbieter sind simuliert. Sie zeigt gefahrlos wiederholbare Anfragen, Rate-Limiting und Monitoring.',
         'proj.p3.tag': 'Asynchrone SaaS-Integrationsplattform',
-        'proj.p3.desc': 'Eine robuste, asynchrone Integrationsplattform mit Django und Celery, die OAuth-Verbindungen, Webhook-Verarbeitung und SaaS-API-Integrationen simuliert. Zeigt asynchrone Workflows, Idempotenz, Rate-Limiting, Monitoring und sicheres, produktionsreifes Deployment.',
+        'proj.p3.desc': 'Ein Demo-Backend, das Webhooks empfängt und im Hintergrund an ein CRM sendet. OAuth und HubSpot sind simuliert. Es zeigt gefahrlos wiederholbare Webhooks, Rate-Limiting, Monitoring und automatisierte Tests.',
+
+        'proj.os.title': 'Open Source',
+        'proj.os.tag': 'Eingereichte Fixes für Django-Projekte, derzeit im Review',
+        'proj.os.bullets': '<li><a href="https://github.com/tfranzel/drf-spectacular/pull/1572" target="_blank" rel="noopener">drf-spectacular</a>: entfernt eine überflüssige Regel aus generierter API-Dokumentation</li><li><a href="https://github.com/open-zaak/open-zaak/pull/2692" target="_blank" rel="noopener">Open Zaak</a>: behebt einen Serverfehler beim Löschen eines verknüpften Dokuments</li><li><a href="https://github.com/onaio/ona-oidc/pull/211" target="_blank" rel="noopener">ona-oidc</a>: behebt einen Serverfehler im Login-Callback</li>',
 
         // Education
         'edu.eyebrow': 'Ausbildung & Sprachen',
@@ -105,11 +109,11 @@ const translations = {
         // Contact
         'contact.eyebrow': 'Kontakt',
         'contact.title': 'Lassen Sie uns etwas Zuverlässiges bauen',
-        'contact.lead': 'Ich bin offen für Positionen als AI Engineer, AI Developer und Python/LLM Engineer in ganz Deutschland. Ich besitze eine gültige deutsche Arbeitserlaubnis – sofort einsatzbereit, ohne Visa-Sponsoring – melden Sie sich gerne.',
+        'contact.lead': 'Ich bin offen für Vollzeitstellen als Python- oder Backend-Entwickler in ganz Deutschland, auch in Teams mit KI-Projekten. Ich habe eine gültige deutsche Arbeitserlaubnis und brauche kein Visa-Sponsoring.',
         'contact.email': 'E-Mail',
 
         // Footer
-        'footer.text': '© 2026 Abderrahmane Chabira · AI Engineer · Augsburg, Deutschland'
+        'footer.text': '© 2026 Abderrahmane Chabira · Python Backend Engineer, KI-Integrationen · Augsburg, Deutschland'
     }
 };
 
