@@ -257,18 +257,6 @@ section:nth-child(even) { background: var(--bg-alt); }
     opacity: 0.4;
 }
 
-/* ================= STATS ================= */
-.stats {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-    padding: 36px 0 0;
-    border-top: 1px solid var(--border);
-    margin-top: 40px;
-}
-.stat h3 { font-size: 2rem; font-weight: 800; color: var(--primary); letter-spacing: -0.02em; }
-.stat p { color: var(--text-muted); font-size: 0.9rem; margin: 4px 0 0; }
-
 /* ================= ABOUT ================= */
 .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: start; }
 .about-text p { color: var(--text-muted); margin: 0 0 16px; }
@@ -461,7 +449,6 @@ footer {
     .about-grid { grid-template-columns: 1fr; gap: 32px; }
     .skills-grid { grid-template-columns: 1fr; }
     .edu-grid { grid-template-columns: 1fr; }
-    .stats { grid-template-columns: repeat(2, 1fr); gap: 24px 16px; }
 }
 @media (max-width: 640px) {
     section { padding: 60px 0; }
