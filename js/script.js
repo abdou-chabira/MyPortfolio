@@ -15,7 +15,7 @@ const translations = {
         // Hero
         'hero.badge': 'Offen für Vollzeitstellen in Deutschland',
         'hero.role': 'Python Backend Engineer, KI-Integrationen',
-        'hero.desc': 'Ich entwickle APIs, Integrationen und Hintergrundverarbeitung mit Django, PostgreSQL, Celery und Redis und binde KI über die APIs von OpenAI und Anthropic Claude an.',
+        'hero.desc': 'Seit 6 Jahren entwickle ich APIs, Zahlungssysteme und Hintergrundprozesse mit Python, Django, PostgreSQL, Celery und Redis. Außerdem binde ich KI über die APIs von OpenAI und Anthropic Claude ein.',
         'hero.cv': '⬇ Lebenslauf herunterladen',
         'hero.cvEn': 'Englisch',
         'hero.cvDe': 'Deutsch',
@@ -23,9 +23,9 @@ const translations = {
 
         // About
         'about.eyebrow': 'Über mich',
-        'about.title': 'Backend-Entwicklung mit praxisnahen KI-Integrationen',
-        'about.p1': 'Python-Backend-Entwickler mit 6 Jahren Erfahrung in APIs, Integrationen und Hintergrundverarbeitung mit Django, PostgreSQL, Celery und Redis. Ich habe ein Finanzverwaltungssystem von Grund auf entwickelt, die Erstellung von Berichten beschleunigt und an stark genutzten API-Integrationen gearbeitet. Aktuell entwickle ich eine B2B-Plattform mit Zahlungsabwicklung und KI-gestütztem Onboarding über die Anthropic Claude API.',
-        'about.p2': 'Ich teste meinen Code mit pytest, dokumentiere ihn und habe Dienste mit Docker und CI/CD auf AWS bereitgestellt und betrieben.',
+        'about.title': 'Backend-Entwicklung, mit KI dort, wo sie hilft',
+        'about.p1': 'Ich bin Python-Backend-Entwickler. Ich habe ein Finanzverwaltungssystem für eine Rentenkasse und Integrationen für ein US-amerikanisches SaaS-Unternehmen gebaut. Aktuell entwickle ich eine B2B-Publishing-Plattform mit Zahlungen und Anbieterportalen.',
+        'about.p2': 'KI-Funktionen setze ich dort ein, wo sie Arbeit sparen, zum Beispiel um aus einer Unternehmenswebsite ein fertiges Profil zu erstellen. Ich schreibe automatisierte Tests mit pytest und habe in Remote-Teams und vor Ort gearbeitet.',
         'about.p3': 'Ich lebe in Augsburg, habe eine gültige deutsche Arbeitserlaubnis (kein Visa-Sponsoring nötig), bin offen für Vollzeitstellen und umzugsbereit innerhalb Deutschlands.',
         'about.h1title': 'Backend & APIs',
         'about.h1desc': 'REST-APIs mit Django, Django REST Framework und Flask, mit PostgreSQL, MySQL und Redis.',
@@ -39,7 +39,7 @@ const translations = {
         // Skills
         'skills.eyebrow': 'Kenntnisse',
         'skills.title': 'Technischer Werkzeugkasten',
-        'skills.lead': 'Die Sprachen, Frameworks und Plattformen, mit denen ich Backends und KI-Integrationen baue.',
+        'skills.lead': 'Die Sprachen, Datenbanken und Plattformen, mit denen ich Backends und KI-Funktionen baue.',
         'skills.c1': '<span class="ic">🐍</span> Sprachen & Frameworks',
         'skills.cai': '<span class="ic">🤖</span> KI-Integrationen',
         'skills.c2': '<span class="ic">🗄️</span> Datenbanken',
@@ -73,7 +73,7 @@ const translations = {
         // Projects
         'proj.eyebrow': 'Projekte',
         'proj.title': 'Ausgewählte Arbeiten',
-        'proj.lead': 'Projekte mit Django und Flask, Hintergrundverarbeitung und KI-Integrationen.',
+        'proj.lead': 'Backend-Projekte mit APIs, Hintergrundprozessen und KI-Funktionen.',
         'proj.link': 'GitHub-Repository ↗',
         'proj.p1.tag': 'Vertriebsbriefings aus einer Unternehmens-URL',
         'proj.p1.desc': 'Ein Django-Backend für Unternehmensrecherche und Kontaktaufnahme:',
@@ -82,11 +82,12 @@ const translations = {
         'proj.p4.desc': 'Eine webhook-gesteuerte, asynchrone Audioverarbeitungs-Pipeline, die Anrufaufzeichnungen in Transkripte und Sentiment-Signale überführt:',
         'proj.p4.bullets': '<li>Verarbeitung von Anrufaufzeichnungen, ohne die Hauptanwendung zu blockieren – mit Python, Flask, Celery und AWS EC2/S3</li><li>Speech-to-Text-Transkription mit TensorFlow und anschließender Sentimentanalyse der Audiospuren von Anrufer und Angerufenem</li><li>Asynchrone Task-Verarbeitung mit Retries zur Bewältigung schwankender Audioverarbeitungslasten</li>',
         'proj.p2.tag': 'Asynchrone B2B-Datenanreicherungs-Plattform',
-        'proj.p2.desc': 'Eine skalierbare, asynchrone Lead-Enrichment-Plattform mit Django und Celery, die reale SaaS-Enrichment-Workflows simuliert. Demonstriert verteilte Task-Verarbeitung, Idempotenz-Schutz, Rate-Limiting, Monitoring und produktionsreife Sicherheit.',
+        'proj.p2.desc': 'Eine Demo-API, die Vertriebskontakte im Hintergrund mit Django und Celery anreichert. Die Datenanbieter sind simuliert. Sie zeigt gefahrlos wiederholbare Anfragen, Rate-Limiting und Monitoring.',
         'proj.p3.tag': 'Asynchrone SaaS-Integrationsplattform',
-        'proj.p3.desc': 'Eine robuste, asynchrone Integrationsplattform mit Django und Celery, die OAuth-Verbindungen, Webhook-Verarbeitung und SaaS-API-Integrationen simuliert. Zeigt asynchrone Workflows, Idempotenz, Rate-Limiting, Monitoring und sicheres, produktionsreifes Deployment.',
-        'proj.os.tag': 'Bei Django-Projekten eingereichte Fixes, derzeit im Review',
-        'proj.os.bullets': '<li><strong>drf-spectacular</strong> (<a href="https://github.com/tfranzel/drf-spectacular/pull/1572" target="_blank" rel="noopener">Pull Request 1572</a>): entfernt eine überflüssige Regel aus generierter API-Dokumentation</li><li><strong>Open Zaak</strong> (<a href="https://github.com/open-zaak/open-zaak/pull/2692" target="_blank" rel="noopener">Pull Request 2692</a>): behebt einen Serverfehler beim Löschen eines verknüpften Dokuments</li><li><strong>ona-oidc</strong> (<a href="https://github.com/onaio/ona-oidc/pull/211" target="_blank" rel="noopener">Pull Request 211</a>): behebt einen Serverfehler im Login-Callback</li>',
+        'proj.p3.desc': 'Ein Demo-Backend, das Webhooks empfängt und im Hintergrund an ein CRM sendet. OAuth und HubSpot sind simuliert. Es zeigt gefahrlos wiederholbare Webhooks, Rate-Limiting, Monitoring und automatisierte Tests.',
+        'proj.os.title': 'Open Source',
+        'proj.os.tag': 'Eingereichte Fixes für Django-Projekte, derzeit im Review',
+        'proj.os.bullets': '<li><a href="https://github.com/tfranzel/drf-spectacular/pull/1572" target="_blank" rel="noopener">drf-spectacular</a>: entfernt eine überflüssige Regel aus generierter API-Dokumentation</li><li><a href="https://github.com/open-zaak/open-zaak/pull/2692" target="_blank" rel="noopener">Open Zaak</a>: behebt einen Serverfehler beim Löschen eines verknüpften Dokuments</li><li><a href="https://github.com/onaio/ona-oidc/pull/211" target="_blank" rel="noopener">ona-oidc</a>: behebt einen Serverfehler im Login-Callback</li>',
 
         // Education
         'edu.eyebrow': 'Ausbildung & Sprachen',
@@ -108,7 +109,7 @@ const translations = {
         // Contact
         'contact.eyebrow': 'Kontakt',
         'contact.title': 'Lassen Sie uns etwas Zuverlässiges bauen',
-        'contact.lead': 'Ich bin offen für Vollzeitstellen im Bereich Python-Backend und KI-Integration und umzugsbereit innerhalb Deutschlands. Ich habe eine gültige deutsche Arbeitserlaubnis und benötige kein Visa-Sponsoring. Melden Sie sich gerne.',
+        'contact.lead': 'Ich bin offen für Vollzeitstellen als Python- oder Backend-Entwickler in ganz Deutschland, auch in Teams mit KI-Projekten. Ich habe eine gültige deutsche Arbeitserlaubnis und brauche kein Visa-Sponsoring.',
         'contact.email': 'E-Mail',
 
         // Footer
